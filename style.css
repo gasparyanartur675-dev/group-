@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    max-width: 1160px;
+    margin: 0 auto;
+}
+ul{
+    list-style: none; 
+}
+a{
+    text-decoration: none;
+    padding: 28px 0 48.5px 0;
+}
+
+.logo{
+    text-align: center;
+    border-bottom: 1px solid #E9E9E9;
+}
+.logo img{
+    width: 181px;
+    margin: 29px 0 25.5px 0;
+}
+
+.menu ul{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.menu ul a{
+    display: inline-block;
+    padding: 21.5 0 20px 0;
+    font-size: 16px;
+     color: black;  
+}
+
+.card{
+    width: 360px;
+    height: 459px;
+   
+}
+.red-p{
+    color: red;
+    padding: 16px 0px;
+}
+.card ul{
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    padding: 16px 0px;
+
+}
+
+section > div{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
